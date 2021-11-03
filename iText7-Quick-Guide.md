@@ -12,6 +12,7 @@ Main menu
 > [Chapter 2: Defining styles with CSS](https://kb.itextpdf.com/home/it7kb/ebooks/itext-7-converting-html-to-pdf-with-pdfhtml/chapter-2-defining-styles-with-css)
 > 
 > [Chapter 3: Generating PDF based on Media Queries](https://kb.itextpdf.com/home/it7kb/ebooks/itext-7-converting-html-to-pdf-with-pdfhtml/chapter-3-generating-pdf-based-on-media-queries)
+> 
 > [Chapter 4: Creating reports using pdfHTML](https://kb.itextpdf.com/home/it7kb/ebooks/itext-7-converting-html-to-pdf-with-pdfhtml/chapter-4-creating-reports-using-pdfhtml)
 > 
 > [Chapter 5: Custom tag workers and CSS appliers](https://kb.itextpdf.com/home/it7kb/ebooks/itext-7-converting-html-to-pdf-with-pdfhtml/chapter-5-custom-tag-workers-and-css-appliers)
