@@ -17,7 +17,10 @@ Prepare a simple Excel/Word/Powerpoint, I created an Excel that contains a table
 1. Click Reflect Code
 1. Copy the generated cs code to your Visual Studio
 
-### Sample Code and Explanation
+![image](https://github.com/Otaku-Projects/ReportEngine/assets/56910193/b131a085-3850-4cd2-8b2a-6de41dcd1135)
+
+
+## Sample Code and Explanation
 
 ```cs
 // ...
