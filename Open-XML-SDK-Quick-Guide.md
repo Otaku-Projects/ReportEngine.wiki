@@ -75,9 +75,19 @@ GenerateWorkbookStylesPart1Content()
 
             Border border2 = new Border();
 //...
-
             borders1.Append(border1); // index = 0
             borders1.Append(border2); // index = 1
+
+            #region cell format: numeric, date, time, datetime, string
+            NumberingFormats numberingFormats1 = new NumberingFormats() { Count = (UInt32Value)1U };
+            NumberingFormat numberingFormat1 = new NumberingFormat() { NumberFormatId = (UInt32Value)164U, FormatCode = "\"HK$\"#,##0.00" };
+            NumberingFormat numberingFormat2 = new NumberingFormat() { NumberFormatId = (UInt32Value)9U, FormatCode = "0" };
+            NumberingFormat numberingFormat3 = new NumberingFormat() { NumberFormatId = (UInt32Value)165U, FormatCode = "@" };
+
+            numberingFormats1.Append(numberingFormat1);
+            numberingFormats1.Append(numberingFormat2);
+            numberingFormats1.Append(numberingFormat3);
+            #endregion
 
             CellFormats cellFormats1 = new CellFormats(){ Count = (UInt32Value)6U };
 
@@ -109,6 +119,17 @@ generate content, column style, row style, cell value and style, filter, merge c
 ```
 * cell12 using index 2 of Shared string content which "HKID no."
 * StyleIndex = (UInt32Value)5U means cellFormat7 which is associated with specified border, alignment
+* NumberFormatId = (UInt32Value)0U control the cell format, open XML 2.0/3.0 excel predefined NumberFormatId from 0 ~ 49, I custom made 164, 165
+
+for using 164 Hong Kong Dollar format "\"HK$\"#,##0.00", change the NumberFormatId to 164 in `CellFormat cellFormat7 = new CellFormat(){ NumberFormatId = (UInt32Value)0U,`
+
+or create a new CellFormat, set NumberFormatId as 164 on initial, add to cellFormats1, update the Count of cellFormats1, then update the Cell's StyleIndex
+
+In conclusion, to locate a cell format, from Cell > Cell's StyleIndex > CellFormat (Refer to CellFormats appended index) > NumberFormatId (Refer to NumberingFormat's NumberingFormatId appended in NumberingFormats)
+
+Microsoft is suck, how fraking complicated
+
+https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.numberingformat?view=openxml-3.0.1
 
 GenerateSpreadsheetPrinterSettingsPart1Content()<br>
 Print area settings? (not sure)
